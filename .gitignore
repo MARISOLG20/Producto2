@@ -1,0 +1,4 @@
+*.exe
+*.class
+node_modules/
+temp_*.xml
