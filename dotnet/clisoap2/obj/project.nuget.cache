@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "fpzeWsJcRs4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\marmo\\P2Desarrollo\\dotnet\\clisoap2\\clisoap2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marmo\\.nuget\\packages\\humanizer.core\\3.0.10\\humanizer.core.3.0.10.nupkg.sha512",
+    "C:\\Users\\marmo\\.nuget\\packages\\humanizer.core.es\\3.0.10\\humanizer.core.es.3.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
